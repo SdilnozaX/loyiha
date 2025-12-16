@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transport Avtomatizatsiyasi - Kirish</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./styles/login.css">
+</head>
+<body>
+    <div class="login-container">
+        <!-- Welcome Section -->
+        <div class="welcome-section">
+            <div class="welcome-content">
+                <div class="logo">
+                    <i class="fas fa-bus"></i>
+                    Transport<span>Avto</span>
+                </div>
+                
+                <h1>Transport Tizimiga Xush Kelibsiz!</h1>
+                <p>Zamonaviy transport tizimi orqali chiptalarni osongina sotib oling va sayohatingizni rejalashtiring.</p>
+                
+                <ul class="features">
+                    <li><i class="fas fa-check-circle"></i> Tez va oson chipta sotib olish</li>
+                    <li><i class="fas fa-check-circle"></i> Xavfsiz to'lov tizimi</li>
+                    <li><i class="fas fa-check-circle"></i> 24/7 mijozlarga xizmat</li>
+                    <li><i class="fas fa-check-circle"></i> Barcha yo'nalishlar bo'yicha chiptalar</li>
+                    <li><i class="fas fa-check-circle"></i> Mobil qurilmalar uchun optimallashtirilgan</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Login Section -->
+        <div class="login-section">
+            <div class="login-header">
+                <h2>Tizimga Kirish</h2>
+                <p>Hisobingizga kirish uchun quyidagi formalarni to'ldiring</p>
+            </div>
+
+            <!-- Tab Navigation -->
+            <div class="tab-navigation">
+                <button class="tab-btn user active" data-tab="user-login">
+                    <i class="fas fa-user"></i>
+                    Foydalanuvchi
+                </button>
+                <button class="tab-btn admin" data-tab="admin-login">
+                    <i class="fas fa-user-shield"></i>
+                    Administrator
+                </button>
+            </div>
+
+            <!-- User Login Form -->
+            <form id="user-login" class="login-form user-form active">
+                <div class="form-group">
+                    <label for="user-phone"><i class="fas fa-phone"></i> Telefon raqami</label>
+                    <div class="input-with-icon">
+                        <i class="fas fa-phone"></i>
+                        <input type="tel" id="user-phone" class="form-control" placeholder="+998 XX XXX XX XX" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="user-password"><i class="fas fa-lock"></i> Parol</label>
+                    <div class="input-with-icon">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="user-password" class="form-control" placeholder="Parolingizni kiriting" required>
+                        <button type="button" class="password-toggle" onclick="togglePassword('user-password')">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn user-btn">
+                    <i class="fas fa-sign-in-alt"></i>
+                    Tizimga kirish
+                </button>
+
+                <div class="login-links">
+                    <a href="index.html">
+                        <i class="fas fa-home"></i>
+                        Bosh sahifaga qaytish
+                    </a>
+                    <a href="#" id="user-register">
+                        <i class="fas fa-user-plus"></i>
+                        Ro'yxatdan o'tish
+                    </a>
+                </div>
+            </form>
+
+            <!-- Admin Login Form -->
+            <form id="admin-login" class="login-form admin-form">
+                <div class="form-group">
+                    <label for="admin-username"><i class="fas fa-user"></i> Foydalanuvchi nomi</label>
+                    <div class="input-with-icon">
+                        <i class="fas fa-user"></i>
+                        <input type="text" id="admin-username" class="form-control" placeholder="admin" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="admin-password"><i class="fas fa-lock"></i> Parol</label>
+                    <div class="input-with-icon">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="admin-password" class="form-control" placeholder="••••••••" required>
+                        <button type="button" class="password-toggle" onclick="togglePassword('admin-password')">
+                            <i class="fas fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn admin-btn">
+                    <i class="fas fa-sign-in-alt"></i>
+                    Admin paneliga kirish
+                </button>
+
+                <!-- Demo Credentials -->
+                <div class="demo-credentials">
+                    <h4><i class="fas fa-info-circle"></i> Demo ma'lumotlar</h4>
+                    <div class="credential-item">
+                        <strong>Foydalanuvchi nomi:</strong> admin
+                    </div>
+                    <div class="credential-item">
+                        <strong>Parol:</strong> admin
+                    </div>
+                </div>
+
+                <div class="login-links">
+                    <a href="index.html">
+                        <i class="fas fa-home"></i>
+                        Bosh sahifaga qaytish
+                    </a>
+                    <a href="#">
+                        <i class="fas fa-key"></i>
+                        Parolni unutdingizmi?
+                    </a>
+                </div>
+            </form>
+
+            <div class="language-selector">
+                <select id="language">
+                    <option value="uz">O'zbekcha</option>
+                    <option value="ru">Русский</option>
+                    <option value="en">English</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transport Avtomatizatsiyasi - Bosh sahifa</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./styles/index.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-bus"></i>
+                    Transport<span>Avto</span>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-home"></i> Bosh Sahifa</a></li>
+                        <li><a href="#tickets"><i class="fas fa-ticket-alt"></i> Chipta Sotib Olish</a></li>
+                        <li><a href="#features"><i class="fas fa-star"></i> Xizmatlar</a></li>
+                        <li><a href="login.html"><i class="fas fa-user-shield"></i> Admin</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Transport Korxonalari Uchun Zamonaviy Tizim</h1>
+            <p>Chipta sotish, yo'lovchilarni hisobga olish jarayonlarini avtomatlashtirish orqali operatsion samaradorlikni oshiring, yo'lovchi xizmatini tezlashtiring va moliyaviy hisobotlarni real-vaqt rejimida taqdim eting.</p>
+            <a href="#tickets" class="btn">
+                <i class="fas fa-rocket"></i>
+                Chipta Sotib Olish
+            </a>
+        </div>
+    </section>
+
+    <!-- Tickets Section -->
+    <section id="tickets" class="tickets-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Mavjud Chiptalar</h2>
+                <p>Qulay va ishonchli sayohat uchun yo'nalishlarimizni tanlang</p>
+            </div>
+            
+            <div class="tickets-grid">
+                <!-- Ticket 1 -->
+                <div class="ticket-card">
+                    <div class="ticket-icon">🚌</div>
+                    <h3>Toshkent - Samarqand</h3>
+                    <p>Qulay avtobusda sayohat qiling. Istiqomatli transport, konditsioner, Wi-Fi</p>
+                    <div class="ticket-price">₿ 45,000</div>
+                    <button class="btn btn-success buy-ticket" data-route="Toshkent - Samarqand" data-price="45000">
+                        <i class="fas fa-shopping-cart"></i>
+                        Chipta sotib olish
+                    </button>
+                </div>
+                
+                <!-- Ticket 2 -->
+                <div class="ticket-card">
+                    <div class="ticket-icon">🚌</div>
+                    <h3>Toshkent - Buxoro</h3>
+                    <p>Qulay avtobusda sayohat qiling. Istiqomatli transport, konditsioner, Wi-Fi</p>
+                    <div class="ticket-price">₿ 60,000</div>
+                    <button class="btn btn-success buy-ticket" data-route="Toshkent - Buxoro" data-price="60000">
+                        <i class="fas fa-shopping-cart"></i>
+                        Chipta sotib olish
+                    </button>
+                </div>
+                
+                <!-- Ticket 3 -->
+                <div class="ticket-card">
+                    <div class="ticket-icon">🚌</div>
+                    <h3>Toshkent - Andijon</h3>
+                    <p>Qulay avtobusda sayohat qiling. Istiqomatli transport, konditsioner, Wi-Fi</p>
+                    <div class="ticket-price">₿ 75,000</div>
+                    <button class="btn btn-success buy-ticket" data-route="Toshkent - Andijon" data-price="75000">
+                        <i class="fas fa-shopping-cart"></i>
+                        Chipta sotib olish
+                    </button>
+                </div>
+
+                <!-- Ticket 4 -->
+                <div class="ticket-card">
+                    <div class="ticket-icon">🚌</div>
+                    <h3>Toshkent - Farg'ona</h3>
+                    <p>Qulay avtobusda sayohat qiling. Istiqomatli transport, konditsioner, Wi-Fi</p>
+                    <div class="ticket-price">₿ 65,000</div>
+                    <button class="btn btn-success buy-ticket" data-route="Toshkent - Farg'ona" data-price="65000">
+                        <i class="fas fa-shopping-cart"></i>
+                        Chipta sotib olish
+                    </button>
+                </div>
+
+                <!-- Ticket 5 -->
+                <div class="ticket-card">
+                    <div class="ticket-icon">🚌</div>
+                    <h3>Toshkent - Namangan</h3>
+                    <p>Qulay avtobusda sayohat qiling. Istiqomatli transport, konditsioner, Wi-Fi</p>
+                    <div class="ticket-price">₿ 70,000</div>
+                    <button class="btn btn-success buy-ticket" data-route="Toshkent - Namangan" data-price="70000">
+                        <i class="fas fa-shopping-cart"></i>
+                        Chipta sotib olish
+                    </button>
+                </div>
+
+                <!-- Ticket 6 -->
+                <div class="ticket-card">
+                    <div class="ticket-icon">🚌</div>
+                    <h3>Samarqand - Buxoro</h3>
+                    <p>Qulay avtobusda sayohat qiling. Istiqomatli transport, konditsioner, Wi-Fi</p>
+                    <div class="ticket-price">₿ 35,000</div>
+                    <button class="btn btn-success buy-ticket" data-route="Samarqand - Buxoro" data-price="35000">
+                        <i class="fas fa-shopping-cart"></i>
+                        Chipta sotib olish
+                    </button>
+                </div>
+
+                <!-- Ticket 7 -->
+                <div class="ticket-card">
+                    <div class="ticket-icon">🚌</div>
+                    <h3>Buxoro - Xiva</h3>
+                    <p>Qulay avtobusda sayohat qiling. Istiqomatli transport, konditsioner, Wi-Fi</p>
+                    <div class="ticket-price">₿ 40,000</div>
+                    <button class="btn btn-success buy-ticket" data-route="Buxoro - Xiva" data-price="40000">
+                        <i class="fas fa-shopping-cart"></i>
+                        Chipta sotib olish
+                    </button>
+                </div>
+
+                <!-- Ticket 8 -->
+                <div class="ticket-card">
+                    <div class="ticket-icon">🚌</div>
+                    <h3>Andijon - Farg'ona</h3>
+                    <p>Qulay avtobusda sayohat qiling. Istiqomatli transport, konditsioner, Wi-Fi</p>
+                    <div class="ticket-price">₿ 25,000</div>
+                    <button class="btn btn-success buy-ticket" data-route="Andijon - Farg'ona" data-price="25000">
+                        <i class="fas fa-shopping-cart"></i>
+                        Chipta sotib olish
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Bizning Afzalliklarimiz</h2>
+                <p>Nega aynan bizni tanlashingiz kerak</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Tez va Ishonchli</h3>
+                    <p>Bir necha daqiqada chipta sotib olish va tez jo'natmalar. 24/7 xizmat</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Xavfsiz To'lov</h3>
+                    <p>Xavfsiz to'lov tizimi va ma'lumotlaringiz himoyasi. SSL shifrlash</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>Zamonaviy Texnologiyalar</h3>
+                    <p>Eng so'ngi texnologiyalar asosida yaratilgan tizim. Mobil ilova</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">👥</div>
+                    <h3>24/7 Qo'llab-quvvatlash</h3>
+                    <p>Kunduzi-kechasi mijozlarga yordam ko'rsatamiz. Tez javob</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Arzon Narxlar</h3>
+                    <p>Raqobatbardosh narxlar va aksiyalar. Sifatli xizmat arzon narxda</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🕒</div>
+                    <h3>Aniq Vaqt</h3>
+                    <p>Har qanday kechikishsiz aniq vaqtda jo'natmalar. Vaqtni tejang</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">10,000+</div>
+                    <div class="stat-label">Mamnun Mijozlar</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Yo'nalishlar</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">99%</div>
+                    <div class="stat-label">Ishonchlilik</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">24/7</div>
+                    <div class="stat-label">Qo'llab-quvvatlash</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3><i class="fas fa-bus"></i> TransportAvto</h3>
+                    <p>Transport korxonalari uchun avtomatlashtirish yechimlari. Zamonaviy va ishonchli xizmat.</p>
+                </div>
+                <div class="footer-column">
+                    <h3><i class="fas fa-link"></i> Tez Havolalar</h3>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Bosh Sahifa</a></li>
+                        <li><a href="#tickets"><i class="fas fa-chevron-right"></i> Chipta Sotib Olish</a></li>
+                        <li><a href="#features"><i class="fas fa-chevron-right"></i> Xizmatlar</a></li>
+                        <li><a href="login.html"><i class="fas fa-chevron-right"></i> Admin Panel</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3><i class="fas fa-phone"></i> Aloqa Ma'lumotlari</h3>
+                    <ul>
+                        <li><a href="tel:+998901234567"><i class="fas fa-phone"></i> +998 90 123 45 67</a></li>
+                        <li><a href="mailto:info@transportavto.uz"><i class="fas fa-envelope"></i> info@transportavto.uz</a></li>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> Toshkent shahri, Yunusobod tumani</a></li>
+                        <li><a href="#"><i class="fab fa-telegram"></i> Telegram kanal</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 TransportAvto. Barcha huquqlar himoyalangan. | <a href="#" style="color: #aaa;">Maxfiylik siyosati</a> | <a href="#" style="color: #aaa;">Foydalanish shartlari</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Payment Modal -->
+    <div id="payment-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>To'lovni amalga oshirish</h3>
+                <div class="close">&times;</div>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label for="passenger-name"><i class="fas fa-user"></i> Yo'lovchi ismi</label>
+                    <input type="text" id="passenger-name" class="form-control" placeholder="Ismingizni kiriting" required>
+                </div>
+                <div class="form-group">
+                    <label for="passenger-phone"><i class="fas fa-phone"></i> Telefon raqami</label>
+                    <input type="tel" id="passenger-phone" class="form-control" placeholder="+998 XX XXX XX XX" required>
+                </div>
+                <div class="form-group">
+                    <label for="passenger-email"><i class="fas fa-envelope"></i> Elektron pochta (ixtiyoriy)</label>
+                    <input type="email" id="passenger-email" class="form-control" placeholder="email@example.com">
+                </div>
+                
+                <div class="form-group">
+                    <label><i class="fas fa-credit-card"></i> To'lov usuli</label>
+                    <div class="payment-methods">
+                        <div class="payment-method active" data-method="payme">
+                            <div class="payment-icon"><i class="fab fa-cc-paypal"></i></div>
+                            <div>Payme</div>
+                        </div>
+                        <div class="payment-method" data-method="card">
+                            <div class="payment-icon"><i class="fas fa-credit-card"></i></div>
+                            <div>Bank Karta</div>
+                        </div>
+                        <div class="payment-method" data-method="cash">
+                            <div class="payment-icon"><i class="fas fa-money-bill-wave"></i></div>
+                            <div>Naqd Pul</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="card-payment-fields">
+                    <div class="form-group">
+                        <label for="card-number"><i class="fas fa-credit-card"></i> Karta raqami</label>
+                        <input type="text" id="card-number" class="form-control" placeholder="XXXX XXXX XXXX XXXX" maxlength="19">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="expiry-date">Amal qilish muddati</label>
+                            <input type="text" id="expiry-date" class="form-control" placeholder="MM/YY" maxlength="5">
+                        </div>
+                        <div class="form-group">
+                            <label for="cvv">CVV</label>
+                            <input type="text" id="cvv" class="form-control" placeholder="XXX" maxlength="3">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="card-holder">Karta egasi</label>
+                        <input type="text" id="card-holder" class="form-control" placeholder="Karta egasining ismi">
+                    </div>
+                </div>
+                
+                <div class="price-summary">
+                    <div class="price-row">
+                        <div>Chipta narxi:</div>
+                        <div id="ticket-price">₿ 0</div>
+                    </div>
+                    <div class="price-row">
+                        <div>Xizmat haqi (1%):</div>
+                        <div id="service-fee">₿ 0</div>
+                    </div>
+                    <div class="price-total">
+                        <div>Jami to'lov:</div>
+                        <div id="total-price">₿ 0</div>
+                    </div>
+                </div>
+                
+                <div class="payment-terms">
+                    <label>
+                        <input type="checkbox" id="agree-terms" required>
+                        <span>Men <a href="#" style="color: #856404; text-decoration: underline;">foydalanish shartlari</a> va <a href="#" style="color: #856404; text-decoration: underline;">maxfiylik siyosati</a> bilan tanishdim va roziman</span>
+                    </label>
+                </div>
+                
+                <button id="confirm-payment" class="btn btn-success" style="width: 100%; padding: 18px; font-size: 1.1rem;">
+                    <i class="fas fa-lock"></i>
+                    To'lovni tasdiqlash
+                </button>
+                
+                <div style="text-align: center; margin-top: 1rem;">
+                    <small style="color: #666;">To'lovlar SSL orqali himoyalangan</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="success-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header" style="background: #4CAF50;">
+                <h3>To'lov Muvaffaqiyatli!</h3>
+                <div class="close">&times;</div>
+            </div>
+            <div class="modal-body" style="text-align: center; padding: 3rem 2rem;">
+                <div class="success-checkmark">
+                    <div class="check-icon">
+                        <span class="icon-line line-tip"></span>
+                        <span class="icon-line line-long"></span>
+                        <div class="icon-circle"></div>
+                        <div class="icon-fix"></div>
+                    </div>
+                </div>
+                <h3 style="color: #4CAF50; margin: 2rem 0 1rem;">Rahmat!</h3>
+                <p style="color: #666; margin-bottom: 2rem; font-size: 1.1rem;">
+                    Sizning chiptangiz muvaffaqiyatli sotib olindi. Chipta ma'lumotlari elektron pochtangizga yuborildi.
+                </p>
+                <div style="background: #f8f9fa; padding: 1.5rem; border-radius: 12px; margin-bottom: 2rem; text-align: left;">
+                    <h4 style="margin-bottom: 1rem; color: #333;">Chipta ma'lumotlari:</h4>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <div><strong>Chipta ID:</strong> <span id="success-ticket-id">TKT-001</span></div>
+                        <div><strong>Yo'lovchi:</strong> <span id="success-passenger-name">-</span></div>
+                        <div><strong>Yo'nalish:</strong> <span id="success-route">-</span></div>
+                        <div><strong>Narxi:</strong> <span id="success-price">-</span></div>
+                        <div><strong>Sana:</strong> <span id="success-date">-</span></div>
+                        <div><strong>Holati:</strong> <span style="color: #4CAF50;">Faol</span></div>
+                    </div>
+                </div>
+                <button class="btn" onclick="printTicket()" style="margin-right: 1rem;">
+                    <i class="fas fa-print"></i>
+                    Chiptani chop etish
+                </button>
+                <button class="btn btn-success" onclick="closeSuccessModal()">
+                    <i class="fas fa-check"></i>
+                    Tushunarli
+                </button>
+            </div>
+        </div>
+    </div>
+<script src="./js/index.js"></script>
+    
+</body>
+</html>
